@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tracescope"
+version = "0.1.0"
+description = "Validate and explain OpenAI-style agent transcripts. Catch orphan tool calls before they bite."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+tracescope = "tracescope.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tracescope*"]
+
